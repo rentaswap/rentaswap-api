@@ -1,0 +1,17 @@
+{
+  "name": "@rentaswap/sdk",
+  "version": "1.0.0",
+  "description": "TypeScript SDK for the rentaswap protocol",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsc"
+  },
+  "dependencies": {
+    "@solana/web3.js": "^1.89.0",
+    "axios": "^1.6.8"
+  },
+  "devDependencies": {
+    "typescript": "^5.4.3"
+  }
+}
